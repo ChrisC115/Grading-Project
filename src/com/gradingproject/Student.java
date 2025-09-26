@@ -1,4 +1,4 @@
-
+package com.gradingproject;
 
 public class Student {
 
@@ -12,7 +12,7 @@ public class Student {
     }
     public void getStudent(){
 
-        System.out.println("This Student's name is" + name);
+        System.out.println("This Student's name is " + name);
 
     }
 }

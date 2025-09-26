@@ -5,11 +5,11 @@ public class Main {
         
     public static void main(String[] args) {
 
-        Student newStudent = new Student(name);
-        newStudent.getStudent();
+        Student newFailure = new Student("Joshua");
+        newFailure.getStudent();
 
-        Student newStudent = new Student("Joshua", 75);
-        newStudent.doxStudent();
+        Grade newGrade = new Grade("Joshua", 15);
+        newGrade.doxStudent();
 
        }
 

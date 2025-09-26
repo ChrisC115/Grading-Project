@@ -8,7 +8,7 @@ public class Grade extends Student {
     private int grade;
 
     //constructor method
-    public void Student(int grade, String name){
+    public Grade(String name, int grade){
         //the super() method accesses the public variable in the superclass, Pet.java
         super(name);
         this.grade = grade;
@@ -16,7 +16,7 @@ public class Grade extends Student {
 
     //behaviors
     public void doxStudent() {
-        System.out.println(name + "has a" + grade + "%");
+        System.out.println(name + " has a " + grade + "%");
 
     }
 }
